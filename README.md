@@ -11,35 +11,38 @@ Analista de datos junior con certificación Data Analyst de TripleTen e Ingenier
 ## Proyectos destacados
 
 ### 1. RappiPlus: rentabilidad, embudo de conversión y retención
-Análisis integral de un servicio digital: ¿se puede confiar en los datos, es rentable, dónde se pierden los usuarios, regresan, funciona el cambio?
-- Limpieza y validación de 25.100 pedidos (nulos, duplicados, devoluciones y outliers que concentraban el 81,4 % del revenue).
-- Rentabilidad: 30,3 % de margen de profit; Laptop Gaming vende con pérdida y el 17,6 % de los pedidos se vende bajo el costo.
-- Embudo con SQL y CTEs: el tramo de pago concentra el 64 % de los usuarios perdidos. Retención por cohortes de 8.000 usuarios.
-- Test z de proporciones sobre un nuevo checkout: sin diferencia significativa (p = 0,42).
+Análisis integral del servicio RappiPlus: ¿son confiables los datos?, ¿es rentable?, ¿dónde se pierden los usuarios?, ¿regresan? y ¿un cambio en el checkout mejora la conversión?
+- 25.100 pedidos limpiados y validados; margen de profit del **30,3 %**.
+- Laptop-Gaming es el único producto que pierde dinero y el **17,6 %** de los pedidos se vende bajo el costo.
+- Embudo con SQL y CTEs: el tramo de pago concentra el **64 %** de los usuarios perdidos. Retención por cohortes de 8.000 usuarios.
+- Test z sobre un nuevo checkout: sin diferencia significativa (p = 0,42).
 
-**Herramientas:** SQL, PostgreSQL, Python, Pandas, Matplotlib, Seaborn, estadística.
+**Herramientas:** SQL, PostgreSQL, Python, Pandas, Power BI, estadística.
 **Repositorio:** [RappiPlus-Analisis-Integral](https://github.com/angelj0l/RappiPlus-Analisis-Integral)
 
 ### 2. Dashboards de ventas en Power BI
-- **Andes Retail Group:** dashboard de dos vistas (resumen y detalle) con ventas 2024 y 2025 de 3 países. Caída del 7 % en ingresos, concentrada en verano y en el segmento Premium. Recomendación de retención con el modelo SCQA.
-- **Andes Capital Real Estate:** dashboard de 3 páginas sobre 8.500 ventas en Ciudad de México y Bogotá, con tabla de fechas, medidas DAX (ingresos, ticket, comisión, participación, crecimiento anual de 11,1 % en 2024) y matriz de cohortes.
+- **Andes Retail Group:** caída del 6,8 % en ingresos, concentrada en verano y en el segmento Premium, con recomendación de retención (modelo SCQA).
+- **Andes Capital Real Estate:** 8.500 ventas en Ciudad de México y Bogotá, con medidas DAX, crecimiento anual de 11,1 % en 2024 y matriz de cohortes.
 
 **Herramientas:** Power BI, DAX, modelado de datos.
-**Archivos y capturas:** [Dashboards-Power-BI-Ventas](https://github.com/angelj0l/Dashboards-Power-BI-Ventas)
+**Repositorio:** [Dashboards-Power-BI-Ventas](https://github.com/angelj0l/Dashboards-Power-BI-Ventas)
 
-### 3. ConnectaTel: análisis exploratorio y segmentación de clientes
-Limpieza de datos, detección de valores inválidos y segmentación por edad y nivel de uso para generar insights comerciales.
-**Herramientas:** Python, Pandas, Seaborn, Jupyter Notebook.
-**Repositorio:** [connectatel-eda-segmentacion](https://github.com/angelj0l/connectatel-eda-segmentacion)
+### 3. Experimento A/B en una landing page
+Evaluación estadística de dos versiones de la página de inicio de un e-commerce (40.000 usuarios). La versión B convierte **15,96 %** frente a 12,57 % de A y sus usuarios gastan más (68,75 frente a 61,09).
 
-### 4. Movilidad urbana y productividad económica (2024)
-Relación entre congestión vehicular y PIB per cápita en ciudades, uniendo y limpiando dos fuentes de datos.
-**Herramientas:** Python, Pandas, Seaborn, Jupyter Notebook.
-**Repositorio:** [urban-mobility-economy-relation-2024](https://github.com/angelj0l/urban-mobility-economy-relation-2024)
+**Herramientas:** Python, Pandas, SciPy, Statsmodels, Seaborn.
+**Repositorio:** [Landing-Experimento-AB](https://github.com/angelj0l/Landing-Experimento-AB)
+
+### 4. NovaRetail+: factores de comportamiento asociados al ingreso
+Análisis correlacional de 15.000 clientes de un e-commerce con Pearson, Spearman, punto-biserial y V de Cramér. Las compras mensuales se asocian fuertemente al ingreso (0,97), con la advertencia de que podría derivarse de él; la membresía premium y la satisfacción casi no lo explican.
+
+**Herramientas:** Python, Pandas, Seaborn, SciPy.
+**Repositorio:** [NovaRetail-Analisis-Correlacional](https://github.com/angelj0l/NovaRetail-Analisis-Correlacional)
 
 ### 5. Clasificación de sonidos urbanos con Machine Learning y TinyML (trabajo de grado)
 Red neuronal convolucional entrenada sobre un dataset propio de 2.373 muestras de audio (93,47 % de exactitud), cuantizada a INT8 (741,8 KB) y desplegada en un microcontrolador ESP32 que guarda los resultados en una base de datos SQLite.
-**Herramientas:** Python, TensorFlow, Keras, C++, SQLite.
+
+**Herramientas:** Python, TensorFlow, Keras, SQLite.
 **Repositorio:** [clasificacion-sonidos-tinyml-esp32](https://github.com/angelj0l/clasificacion-sonidos-tinyml-esp32)
 
 ---
